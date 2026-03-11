@@ -1,0 +1,4 @@
+Nom_01 Cognom1_01 Cognom2_01, nom_01@mail.cat, nom_01.local, 0
+Nom_02 Cognom1_02 Cognom2_02, nom_02@mail.cat, nom_02.local, 0
+Nom_03 Cognom1_03 Cognom2_03, nom_03@mail.cat, nom_03.local, 0
+Nom_04 Cognom1_04 Cognom2_04, nom_04@mail.cat, nom_04.local, 0
